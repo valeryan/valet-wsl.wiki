@@ -18,9 +18,10 @@ This document outlines the steps I take to setup my environment on windows using
 
 ### MySql
 I ran into some issues with MySql not having a password and not being able to get `mysql_secure_installation` to work. As a workaround I used mysqladmin.
-1. Run `sudo usermod -d /var/lib/mysql/ mysql`
-2. Run `sudo mysqladmin -u root -h localhost password examplepass`
-3. Run `sudo service mysql start`
+1. Run `sudo service mysql start`
+2. Run `sudo usermod -d /var/lib/mysql/ mysql`
+3. Run `sudo mysqladmin -u root -h localhost password examplepass`
+4. Run `sudo service mysql restart`
 
 ### Node
 2. Run `curl -sL https://deb.nodesource.com/setup_10.x -o nodesource_setup.sh`.
