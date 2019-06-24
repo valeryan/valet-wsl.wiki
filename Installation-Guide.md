@@ -43,7 +43,7 @@ I ran into some issues with MySql not having a password and not being able to ge
 
 ### Bash Config
 1. Run `vi ~/.bash_aliases`.
-2. Add `export PATH=~/.composer/vendor/bin:$PATH`.
+2. Add `export PATH=~/.config/composer/vendor/bin:$PATH`.
 3. Run `source ~/.bashrc`.
 
 ### Acrylic Setup (Windows)
