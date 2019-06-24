@@ -47,15 +47,14 @@ I ran into some issues with MySql not having a password and not being able to ge
 
 ### Acrylic Setup (Windows)
 1. In Windows hit the **windows key** and search for Acrylic and find **Edit Acrylic Host File**.
-2. Add `127.0.0.1 *.dev` to bottom of the file and save. 
+2. Add `127.0.0.1 *.test` to bottom of the file and save. 
 3. Hit the **windows key** again and search for **Stop Acrylic Service**.
 4. Search again for **Start Acrylic Service**.
 
 ### Valet Setup (WSL)
 1. Run `valet install`.
-2. Run `valet domain dev`. (optional: defaults to .test and my preference is .dev)
 2. Browse to a laravel project folder and run `valet link`.
-3. To test, browse to **folder.dev**.
+3. To test, browse to **folder.test**.
 4. In WSL and in project folder run `valet secure`.
 
 ### Valet Setup (Windows)
