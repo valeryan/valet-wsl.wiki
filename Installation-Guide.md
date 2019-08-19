@@ -16,12 +16,21 @@ This document outlines the steps I take to setup my environment on windows using
 5. Run `sudo apt-get update && sudo apt-get upgrade`
 6. Run `sudo apt-get install network-manager libnss3-tools jq xsel build-essential libssl-dev zip unzip dnsmasq nginx mysql-server php-fpm php-cli php-mysql php-sqlite3 php-intl php-zip php-xml php-curl php-mbstring redis-server php-redis php-pear php-dev pkg-config libz-dev libzip-dev libmemcached-dev libmemcached11 libmemcachedutil2 libmagickwand-dev imagemagick memcached`
 
-### MySql
-I ran into some issues with MySql not having a password and not being able to get `mysql_secure_installation` to work. As a workaround I used mysqladmin.
-1. Run `sudo service mysql start`
-2. Run `sudo usermod -d /var/lib/mysql/ mysql`
-3. Run `sudo mysqladmin -u root -h localhost password examplepass`
-4. Run `sudo service mysql restart`
+### MySql 
+In Ubuntu systems running MySQL 5.7 (and later versions), the root MySQL user is set to authenticate using the auth_socket plugin by default rather than with a password. 
+In order to use a password to connect to MySQL as root, you will need to switch its authentication method from auth_socket to mysql_native_password. To do this, open up the MySQL prompt from your terminal:
+
+1. Run `sudo usermod -d /var/lib/mysql/ mysql`
+2. Run `sudo service mysql start`
+3. Run `sudo mysql`
+4. Run `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'password';` in mysql. Be sure to change password to a strong password of your choosing.
+5. Run `FLUSH PRIVILEGES;` in mysql.
+6. Run `exit`
+7. Run `sudo service mysql restart`
+8. To test logging in as a normal user run `mysql -u root -p` and enter the password from step 4.
+
+
+[Reference](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04)
 
 ### Node
 2. Run `curl -sL https://deb.nodesource.com/setup_10.x -o nodesource_setup.sh`.
