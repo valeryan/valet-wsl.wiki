@@ -37,11 +37,6 @@ In order to use a password to connect to MySQL as root, you will need to switch 
 3. Run `sudo bash nodesource_setup.sh`.
 4. Run `sudo apt-get install nodejs`.
 
-### Yarn
-1. Run `curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`.
-2. Run `echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list`.
-3. Run `sudo apt-get update && sudo apt-get install yarn`.
-
 ### Composer
 1. Run `wget https://getcomposer.org/installer`.
 2. Run `php installer`.
