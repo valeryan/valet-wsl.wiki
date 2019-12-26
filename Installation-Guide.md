@@ -33,7 +33,7 @@ In order to use a password to connect to MySQL as root, you will need to switch 
 [Reference](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04)
 
 ### Node
-2. Run `curl -sL https://deb.nodesource.com/setup_10.x -o nodesource_setup.sh`.
+2. Run `curl -sL https://deb.nodesource.com/setup_12.x -o nodesource_setup.sh`.
 3. Run `sudo bash nodesource_setup.sh`.
 4. Run `sudo apt-get install nodejs`.
 
@@ -57,7 +57,7 @@ In order to use a password to connect to MySQL as root, you will need to switch 
 
 ### Acrylic Setup (Windows)
 1. In Windows hit the **windows key** and search for Acrylic and find **Edit Acrylic Host File**.
-2. Add `127.0.0.1 *.test` to bottom of the file and save. 
+2. Add `127.0.0.1 *.test` to the bottom of the file and save. 
 3. Hit the **windows key** again and search for **Stop Acrylic Service**.
 4. Search again for **Start Acrylic Service**.
 
@@ -65,7 +65,7 @@ In order to use a password to connect to MySQL as root, you will need to switch 
 1. Run `valet install`.
 2. Browse to a laravel project folder and run `valet link`.
 3. To test, browse to **folder.test**.
-4. In WSL and in project folder run `valet secure`.
+4. In WSL and in the project folder run `valet secure`.
 
 ### Valet Setup (Windows)
 1. In Windows Explorer browse to **C:/tools/valet/certs/** and double click the **install_certs.cmd** file. This will install any certs in the folder as trusted root certificates. 
