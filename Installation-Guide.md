@@ -1,6 +1,9 @@
 Windows Development Environment Setup
 =====================================
-This document outlines the steps I take to setup my environment on windows using WSL. This requires being on the windows 10 Creative update or greater. It is written for an Ubuntu version WSL.
+This document outlines the steps I take to setup my environment on windows using WSL. This requires being on the windows 10 Creative update or greater. It is written for the Ubuntu version of WSL. 
+
+# WSL 2 Support
+WSL 2 is not currently supported. It will technically work but several issues may require additional steps. See [Discussion of Known issues with WSL2](https://github.com/valeryan/valet-wsl/issues/7) for more information.
 
 # Windows Setup Prerequisites
 1. Install [WSL](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide).
