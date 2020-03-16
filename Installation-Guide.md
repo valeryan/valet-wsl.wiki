@@ -14,9 +14,14 @@ This document outlines the steps I take to setup my environment on windows using
 3. Add `ALL ALL = (root) NOPASSWD: /usr/sbin/service` and `username ALL=(ALL) NOPASSWD: ALL` to sudoer config.
 4. Run `sudo add-apt-repository ppa:ondrej/php`.
 5. Run `sudo apt-get update && sudo apt-get upgrade`
-6. Run `sudo apt-get install network-manager libnss3-tools jq xsel build-essential libssl-dev zip unzip dnsmasq nginx mysql-server php-fpm php-cli php-mysql php-sqlite3 php-intl php-zip php-xml php-curl php-mbstring redis-server php-redis php-pear php-dev pkg-config libz-dev libzip-dev libmemcached-dev libmemcached11 libmemcachedutil2 libmagickwand-dev imagemagick memcached`
+### Build Tools & Dependencies
+6. Run `sudo apt-get install libnss3-tools jq xsel build-essential libssl-dev zip unzip zlib1g-dev libzip-dev pkg-config libmemcached-dev libmemcached11 libmemcachedutil2 libmagickwand-dev imagemagick memcached redis-server`
+### Networking
+7. Run `sudo apt-get install network-manager dnsmasq`
+### Lamp Stack
+8. Run `sudo apt-get install nginx mysql-server php-fpm php-cli php-mysql php-sqlite3 php-intl php-zip php-xml php-curl php-mbstring php-redis php-pear php-dev`
 
-### MySql 
+### MySql Password
 In Ubuntu systems running MySQL 5.7 (and later versions), the root MySQL user is set to authenticate using the auth_socket plugin by default rather than with a password. 
 In order to use a password to connect to MySQL as root, you will need to switch its authentication method from auth_socket to mysql_native_password. To do this, open up the MySQL prompt from your terminal:
 
@@ -33,9 +38,8 @@ In order to use a password to connect to MySQL as root, you will need to switch 
 [Reference](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-18-04)
 
 ### Node
-2. Run `curl -sL https://deb.nodesource.com/setup_12.x -o nodesource_setup.sh`.
-3. Run `sudo bash nodesource_setup.sh`.
-4. Run `sudo apt-get install nodejs`.
+1. Run `curl -sL https://deb.nodesource.com/setup_13.x | sudo -E bash -`.
+2. Run `sudo apt-get install nodejs`.
 
 ### Composer
 1. Run `wget https://getcomposer.org/installer`.
