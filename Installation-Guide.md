@@ -4,9 +4,8 @@ This document outlines the steps I take to setup my environment on windows using
 
 # Windows Setup Prerequisites
 1. Install [WSL](https://msdn.microsoft.com/en-us/commandline/wsl/install_guide).
-2. Install [Terminus](https://github.com/Eugeny/terminus) and setup to use bash for windows (optional).
+2. Install [Terminus](https://github.com/Eugeny/terminus) and set up to use bash for windows (optional).
 3. Install [Acrylic DNS Proxy](http://mayakron.altervista.org/wikibase/show.php?id=AcrylicHome).
-4. Download [WSL Startup Scripts](https://gist.github.com/valeryan/588856aea1f8ea64792a2cd3f5e4b426).
 
 # WSL Setup
 1. Open a bash instance in a terminal.
@@ -18,7 +17,7 @@ This document outlines the steps I take to setup my environment on windows using
 6. Run `sudo apt-get install libnss3-tools jq xsel build-essential libssl-dev zip unzip zlib1g-dev libzip-dev pkg-config libmemcached-dev libmemcached11 libmemcachedutil2 libmagickwand-dev imagemagick memcached redis-server`
 ### Networking
 7. Run `sudo apt-get install network-manager dnsmasq`
-### Lamp Stack
+### LEMP Stack
 8. Run `sudo apt-get install nginx mysql-server php-fpm php-cli php-mysql php-sqlite3 php-intl php-zip php-xml php-curl php-mbstring php-redis php-pear php-dev`
 
 ### MySql Password
@@ -62,7 +61,7 @@ In order to use a password to connect to MySQL as root, you will need to switch 
 
 ### Valet Setup (WSL)
 1. Run `valet install`.
-2. Browse to a laravel project folder and run `valet link`.
+2. Browse to a Laravel project folder and run `valet link`.
 3. To test, browse to **folder.test**.
 4. In WSL and in the project folder run `valet secure`.
 
@@ -71,10 +70,7 @@ In order to use a password to connect to MySQL as root, you will need to switch 
 7. Refresh your browser and see if HTTPS is enabled and valid. You may need to restart valet and your browser to get everything in sync. 
 
 ### WSL Startup (Windows)
-1. Move the WSL startup scripts you downloaded earlier to **C:/tools/wsl-startup/**.
-2. Make any adjustments to **services.sh**. 
-3. Create a Task Schedule to run **bash-start.vbs** at login. 
-4. Reboot to test startup. You should be able to browse to any valet configured sites after reboot. 
+1. Follow my [WSL Startup Gist](https://gist.github.com/valeryan/588856aea1f8ea64792a2cd3f5e4b426)
 
 ### Setup Cron For Projects
 1 Run `sudo crontab -e`.
