@@ -16,8 +16,10 @@ WSL 2 is not currently supported. It will technically work but several issues ma
 3. Add `ALL ALL = (root) NOPASSWD: /usr/sbin/service` and `username ALL=(ALL) NOPASSWD: ALL` to sudoer config.
 4. Run `sudo add-apt-repository ppa:ondrej/php`.
 5. Run `sudo apt-get update && sudo apt-get upgrade`
+
 ### Build Tools & Dependencies
-6. Run `sudo apt-get install libnss3-tools jq xsel build-essential libssl-dev zip unzip zlib1g-dev libzip-dev pkg-config libmemcached-dev libmemcached11 libmemcachedutil2 libmagickwand-dev imagemagick memcached redis-server`
+6. Run `sudo apt-get install libnss3-tools jq xsel libssl-dev zip unzip pkg-config libmemcached11 libmemcachedutil2 imagemagick memcached redis-server`
+
 ### Networking
 7. Run `sudo apt-get install network-manager dnsmasq`
 ### LEMP Stack
